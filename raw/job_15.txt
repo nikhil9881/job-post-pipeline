@@ -1,0 +1,9 @@
+Senior Data Engineer, Real-Time Systems
+FlashPay, Bengaluru (hybrid, 3 days in office)
+
+About 6 to 9 years of experience
+35 - 50 LPA + ESOPs
+
+You will build low-latency pipelines for payments data using Kafka, Flink, Redis, ClickHouse and Python. Strong understanding of exactly-once semantics is a must.
+
+We value ownership and a bias for action.

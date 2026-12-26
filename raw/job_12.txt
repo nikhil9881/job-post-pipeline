@@ -1,0 +1,8 @@
+Principal Data Engineer - Remote (Singapore based, India candidates welcome)
+Harbor Logistics
+
+We are looking for a principal engineer with 10+ years of experience.
+Compensation: SGD 9,000 - 12,000 per month.
+
+Stack: Python, Go, Kafka, Flink, Snowflake, Terraform, Kubernetes.
+You will set technical direction for the data platform.

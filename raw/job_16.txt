@@ -1,0 +1,9 @@
+Data Engineering Intern
+EduSpark, Remote
+
+Stipend: Rs 15,000 per month
+Duration: 6 months
+No experience needed, but you should know basic Python and SQL.
+Bonus: any project with Pandas, Postgres or Docker.
+
+Pre-placement offer possible based on performance.

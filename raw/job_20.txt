@@ -1,0 +1,9 @@
+We're hiring a Data Platform Engineer!
+
+Company: Lumen Cloud (Dubai, UAE)
+Experience: 4-8 years
+Salary: AED 18,000 - 26,000 monthly, tax free
+
+What we use: Python, Spark, Airflow, S3, Trino, Iceberg, Kubernetes, Grafana.
+
+Visa and flight tickets provided. Apply through our careers page.

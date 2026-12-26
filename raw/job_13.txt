@@ -1,0 +1,10 @@
+Data Engineer (Python / SQL)
+ZenCart Commerce | Jaipur | Full time
+
+Experience required: minimum 2 years
+Salary range: 7 LPA to 10 LPA
+
+JD:
+Write SQL. Write Python. Fix broken pipelines at 2 AM sometimes. Be nice to analysts.
+
+Skills: SQL, Python, Airflow, Postgres, Metabase

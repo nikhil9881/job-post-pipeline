@@ -1,0 +1,5 @@
+Job Title: Data Engineer II
+Company: Brightwave Technologies
+Location: Bengaluru, India
+
+About the role: Brightwave is looking for a data engineer with around 3 years of experience to join our platform team. You will work with Python, PostgreSQL, Kafka and Docker. Experience with Snowflake is a plus. We offer competitive pay and flexible hours.

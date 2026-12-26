@@ -1,0 +1,9 @@
+Data Engineer - Contract to Hire
+RetailX Consulting, Ahmedabad
+
+3-6 yrs | Rs 1,20,000 - 1,60,000 per month for first 6 months
+
+Required: PySpark, Hive, SQL, Azure Data Factory, ADLS
+Optional: Power BI, Delta Lake
+
+Location: Ahmedabad. Relocation support not available.

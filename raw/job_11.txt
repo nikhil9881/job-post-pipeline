@@ -1,0 +1,8 @@
+Associate Data Engineer
+PixelForge Games, Pune
+
+1-3 years. Salary 8-12 LPA.
+Python, SQL, MongoDB, basic AWS.
+You will help build player analytics pipelines.
+
+Send resume to jobs@pixelforge-example.com with subject: ADE

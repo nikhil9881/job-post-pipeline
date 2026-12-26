@@ -1,0 +1,14 @@
+Senior Data Engineer - Pune (Hybrid)
+Acme Analytics Pvt Ltd
+
+We are hiring! 5-8 years experience.
+Salary: 25-35 LPA
+
+Must have: Python, SQL, Airflow, Spark, AWS (S3, Glue)
+Good to have: Kafka, dbt
+
+Responsibilities
+- Build and maintain batch and streaming pipelines
+- Own data quality and monitoring
+
+Apply now!!! Share your CV at hr@acme-example.com

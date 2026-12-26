@@ -1,0 +1,4 @@
+Machine Learning Data Engineer
+Vectorly AI (Series A startup), Remote
+
+We are a 25 person startup building AI search. You will build ingestion pipelines for documents, manage embeddings in Qdrant and Postgres with pgvector, and keep data fresh. 2-5 years. Python, FastAPI, Airflow, Docker, AWS. Salary 20-30 LPA plus equity.

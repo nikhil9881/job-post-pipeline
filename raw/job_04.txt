@@ -1,0 +1,12 @@
+Lead Data Engineer
+Orbit Fintech, Mumbai
+
+Experience: 8+ years
+CTC: Not disclosed
+
+What you'll do:
+  * Design lakehouse architecture on Databricks
+  * Mentor a team of 6 engineers
+  * Work with Delta Lake, PySpark, Azure Data Factory, Terraform
+
+Requirements: strong SQL, Python, system design, stakeholder communication.

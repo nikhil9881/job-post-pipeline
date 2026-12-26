@@ -1,0 +1,6 @@
+Data Platform Engineer (Contract, 6 months)
+GreenGrid Energy - Hyderabad
+
+We need someone who knows GCP: BigQuery, Dataflow, Pub/Sub, Cloud Composer. 4 to 6 years. Rate: Rs 1.8 lakh per month. Python and SQL are mandatory. Kubernetes knowledge is a bonus.
+
+Posted 3 days ago | 42 applicants

@@ -1,0 +1,8 @@
+Data Architect
+MedCore Health Systems
+Mumbai (on-site)
+
+12-16 years
+CTC 45-60 LPA
+
+Define enterprise data models, governance and security for patient data. Hands-on with Azure Synapse, Databricks, Purview, SQL, Python. Knowledge of healthcare data standards is a plus.

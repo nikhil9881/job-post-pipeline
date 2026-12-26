@@ -1,0 +1,8 @@
+Analytics Engineer
+LoopMart, Gurugram (On-site)
+
+2-4 years of experience. 12 to 18 LPA.
+Tools: dbt, Snowflake, SQL, Looker, Git.
+You will turn raw data into clean models used by the business.
+
+Benefits: health insurance, free lunch, learning budget
