@@ -1,4 +1,4 @@
-# job-post-pipeline
+# Job-post-pipeline
 
 
 An ETL pipeline that turns messy job postings into clean, structured rows in Postgres, using an LLM as the transform step.
