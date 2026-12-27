@@ -33,6 +33,7 @@ class Job(BaseModel):
     salary_max: Optional[float] = None
     salary_currency: Optional[str] = None
     salary_period: Optional[str] = None
+    employment_type: Optional[str] = None
     skills: List[str] = []
 
 
@@ -41,6 +42,9 @@ Rules:
 - Return null for anything not stated. Never guess.
 - Convert salary to plain numbers. 1 LPA = 100000 INR per year. 1 lakh = 100000.
 - work_mode must be one of: remote, hybrid, onsite, or null.
+- employment_type must be one of: full_time, contract, contract_to_hire, internship, part_time, or null if not stated. A post that says contract with a              possible permanent offer is contract_to_hire. An internship with a stipend is internship.
+- if the post says internship, intern, or stipend, employment_type is internship, even if a pre-placment offer or job offer is possible later. only use
+contract_to_hire when the post says contract first and permanent later
 - skills is a list of short tool or technology names.
 
 Job post:
@@ -93,6 +97,7 @@ def ensure_tables(conn):
             salary_max REAL,
             salary_currency TEXT,
             salary_period TEXT,
+            employment_type Text,
             skills TEXT[]
         )
     """)
@@ -115,8 +120,8 @@ def upsert_job(conn, h: str, source_file: str, job: Job):
     conn.execute("""
         INSERT INTO jobs (content_hash, source_file, job_title, company, location,
             work_mode, experience_min_years, experience_max_years,
-            salary_min, salary_max, salary_currency, salary_period, skills)
-        VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)
+            salary_min, salary_max, salary_currency, salary_period,employment_type, skills)
+        VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)
         ON CONFLICT (content_hash) DO UPDATE SET
             job_title = EXCLUDED.job_title,
             company = EXCLUDED.company,
@@ -128,10 +133,11 @@ def upsert_job(conn, h: str, source_file: str, job: Job):
             salary_max = EXCLUDED.salary_max,
             salary_currency = EXCLUDED.salary_currency,
             salary_period = EXCLUDED.salary_period,
+            employment_type = EXCLUDED.employment_type,
             skills = EXCLUDED.skills
     """, (h, source_file, job.job_title, job.company, job.location, job.work_mode,
           job.experience_min_years, job.experience_max_years,
-          job.salary_min, job.salary_max, job.salary_currency, job.salary_period,
+          job.salary_min, job.salary_max, job.salary_currency, job.salary_period,job.employment_type,
           job.skills))
 
 

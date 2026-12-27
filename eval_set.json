@@ -1,0 +1,17 @@
+[
+  {"question": "real-time streaming pipelines with Kafka", "relevant": ["job_04.txt", "job_08.txt", "job_09.txt", "job_15.txt", "job_12.txt"]},
+  {"question": "junior role for freshers with little experience", "relevant": ["job_03.txt", "job_11.txt", "job_16.txt"]},
+  {"question": "Google Cloud BigQuery data engineer", "relevant": ["job_05.txt", "job_14.txt"]},
+  {"question": "jobs based in Dubai", "relevant": ["job_20.txt"]},
+  {"question": "remote startup building AI search with embeddings", "relevant": ["job_09.txt"]},
+  {"question": "internship with a monthly stipend", "relevant": ["job_16.txt"]},
+  {"question": "analytics engineer using dbt and Snowflake", "relevant": ["job_06.txt"]},
+  {"question": "Informatica and Oracle ETL developer", "relevant": ["job_07.txt"]},
+  {"question": "Hadoop Hive and Scala big data role", "relevant": ["job_08.txt"]},
+  {"question": "data architect for healthcare on Azure", "relevant": ["job_17.txt"]},
+  {"question": "AWS Glue and Redshift ETL", "relevant": ["job_10.txt"]},
+  {"question": "contract role paid per month", "relevant": ["job_05.txt", "job_19.txt"]},
+  {"question": "Databricks lakehouse team lead", "relevant": ["job_04.txt"]},
+  {"question": "principal engineer setting technical direction", "relevant": ["job_12.txt"]},
+  {"question": "someone who can build FastAPI backends and own data pipelines", "relevant": ["job_18.txt"]}
+]
